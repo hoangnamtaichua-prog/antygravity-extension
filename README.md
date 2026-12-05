@@ -256,3 +256,6 @@ This project is licensed under the **[PolyForm Noncommercial License 1.0.0](./LI
 - **Permitted:** Personal use, study, research, experimentation, hobby projects, and noncommercial organizations.
 - **Not permitted without a separate commercial license:** Commercial use, resale, bundling in commercial products, or offering as a paid service/SaaS.
 - **Required Notice:** Copies and derivative works must retain the license text and `Required Notice: Copyright (c) 2026 hoangnamtaichua-prog (https://github.com/hoangnamtaichua-prog/antygravity-extension)`.
+- **Commercial Licensing:** Need to use this project commercially or in a business product? Contact the author:
+  - Email: [hoangnamtaichua@gmail.com](mailto:hoangnamtaichua@gmail.com)
+  - Telegram: [@jin_1608](https://t.me/jin_1608)
