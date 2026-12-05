@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "antigravity-muse": {
+      "command": "node",
+      "args": [
+        "REPLACE_WITH_PATH_TO/packages/mcp-bridge/dist/index.js"
+      ]
+    }
+  }
+}

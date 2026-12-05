@@ -1,0 +1,17 @@
+{
+  "extensionName": {
+    "message": "Antigravity"
+  },
+  "extensionDescription": {
+    "message": "Your personal Antigravity AI browser agent in Chrome. Hand off tasks, stay in control, and take over any tab anytime."
+  },
+  "commandAskAntigravity": {
+    "message": "Open Antigravity side panel with current tab attached"
+  },
+  "menuAskAntigravity": {
+    "message": "Ask Antigravity about this page"
+  },
+  "menuTakeOver": {
+    "message": "Take control of this tab"
+  }
+}

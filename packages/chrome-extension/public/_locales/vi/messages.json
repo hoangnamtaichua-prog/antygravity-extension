@@ -1,0 +1,17 @@
+{
+  "extensionName": {
+    "message": "Antigravity"
+  },
+  "extensionDescription": {
+    "message": "Tác nhân AI cá nhân của Antigravity trên Chrome. Giao nhiệm vụ duyệt web, theo dõi trực tiếp và giành lại quyền điều khiển bất cứ lúc nào."
+  },
+  "commandAskAntigravity": {
+    "message": "Mở bảng điều khiển Antigravity kèm tab hiện tại"
+  },
+  "menuAskAntigravity": {
+    "message": "Hỏi Antigravity về trang này"
+  },
+  "menuTakeOver": {
+    "message": "Giành quyền điều khiển tab này"
+  }
+}

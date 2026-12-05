@@ -1,0 +1,12 @@
+{
+  "name": "antigravity-muse",
+  "displayName": "Antigravity Muse",
+  "version": "1.0.0",
+  "description": "Control your personal Chrome browser from Antigravity with Tab Groups, Accessibility Tree inspection, virtual cursor, and human takeover overlay.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Check my open Chrome tabs and summarize the active page",
+    "Check any pending browser tasks queued from the Chrome side panel",
+    "Open a site in Chrome and walk me through filling out the form"
+  ]
+}

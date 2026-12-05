@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Antigravity</title>
+    <link rel="stylesheet" href="./sidepanel.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="topbar">
+        <div class="brand">
+          <img src="../icons/icon-32.png" alt="" class="brand-icon" width="24" height="24" />
+          <div>
+            <div class="brand-title">Antigravity</div>
+            <div id="conn-badge" class="conn-badge" data-state="offline">Checking bridge…</div>
+          </div>
+        </div>
+        <button id="pair-btn" class="btn-ghost" type="button" title="Auto-pair and reconnect">
+          Reconnect
+        </button>
+      </header>
+
+      <section class="card profile-card">
+        <div class="section-head">
+          <span class="section-label">This Chrome Profile</span>
+          <button id="pin-default-btn" class="chip-btn" type="button" title="Pin as default profile when profileId is omitted">
+            Pin Default
+          </button>
+        </div>
+        <div class="profile-id-row">
+          <code id="profile-id-text" class="profile-id-code">agp_...</code>
+          <button id="copy-id-btn" class="btn-mini primary" type="button">Copy ID</button>
+        </div>
+        <div class="profile-name-row">
+          <input
+            id="profile-name-input"
+            type="text"
+            maxlength="40"
+            placeholder="Label (e.g. Facebook A Páo, Work)"
+          />
+          <button id="save-profile-btn" class="btn-mini" type="button">Save</button>
+        </div>
+        <div id="profile-hint" class="hint-text">
+          Copy this Profile ID and paste into Antigravity so it targets this exact Chrome profile.
+        </div>
+        <div id="profiles-list" class="profiles-pills"></div>
+      </section>
+
+      <section class="card toggle-row">
+        <div>
+          <div class="row-title">Let Antigravity browse</div>
+          <div class="row-sub">Allow Antigravity to open &amp; control tabs in a dedicated group.</div>
+        </div>
+        <label class="switch">
+          <input id="browse-toggle" type="checkbox" checked />
+          <span class="slider"></span>
+        </label>
+      </section>
+
+      <section class="card composer">
+        <div class="composer-head">
+          <span class="section-label">Send Task to Antigravity</span>
+          <button id="attach-tab-btn" class="chip-btn" type="button">Attach current tab</button>
+        </div>
+        <div id="attached-pill" class="attached-pill" hidden>
+          <span id="attached-title" class="attached-title"></span>
+          <button id="detach-tab-btn" class="pill-x" type="button" aria-label="Detach tab">×</button>
+        </div>
+        <textarea
+          id="prompt-input"
+          rows="3"
+          placeholder="Ask Antigravity to inspect, extract data, fill forms, or automate on this browser..."
+        ></textarea>
+        <div class="quick-chips">
+          <button type="button" class="chip" data-prompt="Summarize the key content of this page.">
+            Summarize page
+          </button>
+          <button type="button" class="chip" data-prompt="Extract the main structured data or table from this page.">
+            Extract data
+          </button>
+          <button type="button" class="chip" data-prompt="Inspect the interactive form fields on this page and tell me what is needed.">
+            Inspect form
+          </button>
+        </div>
+        <div class="composer-footer">
+          <span id="dispatch-hint" class="hint-text"></span>
+          <button id="send-btn" class="btn-primary" type="button">Send Task</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <span class="section-label">Controlled Tabs</span>
+          <span id="tab-count" class="count-badge">0</span>
+        </div>
+        <div id="tabs-list" class="list-stack">
+          <div class="empty">No tabs currently controlled by Antigravity.</div>
+        </div>
+      </section>
+
+      <section class="card">
+        <div class="section-head">
+          <span class="section-label">Tasks &amp; Activity</span>
+          <span id="task-count" class="count-badge">0</span>
+        </div>
+        <div id="tasks-list" class="list-stack">
+          <div class="empty">No browser tasks queued yet.</div>
+        </div>
+        <div id="logs-list" class="logs-box"></div>
+      </section>
+
+      <details class="card settings">
+        <summary class="section-label">Bridge &amp; Safety Settings</summary>
+        <div class="settings-body">
+          <label class="field">
+            <span>Bridge Port</span>
+            <input id="port-input" type="number" min="1024" max="65535" value="41923" />
+          </label>
+          <label class="field">
+            <span>Bridge Token</span>
+            <input id="token-input" type="password" placeholder="Auto-paired from local bridge" />
+          </label>
+          <label class="field">
+            <span>Blocked URL Patterns (one per line)</span>
+            <textarea id="blocklist-input" rows="4"></textarea>
+          </label>
+          <div class="settings-actions">
+            <button id="auto-pair-btn" class="btn-ghost" type="button">Auto-Pair Local</button>
+            <button id="save-settings-btn" class="btn-primary" type="button">Save Settings</button>
+          </div>
+          <div id="settings-msg" class="hint-text"></div>
+        </div>
+      </details>
+    </div>
+    <script type="module" src="./sidepanel.js"></script>
+  </body>
+</html>
