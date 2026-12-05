@@ -9,6 +9,7 @@
 [![Chrome MV3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 [![MCP](https://img.shields.io/badge/Protocol-MCP%20(stdio)-06b6d4)](https://modelcontextprotocol.io/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Release](https://img.shields.io/github/v/release/hoangnamtaichua-prog/antygravity-extension?color=6366f1)](https://github.com/hoangnamtaichua-prog/antygravity-extension/releases/latest)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)](./LICENSE)
 
 </div>
@@ -92,10 +93,12 @@ Script này sẽ tự động:
 
 ### Bước 3 — Nạp Extension vào Google Chrome
 
+Bạn có thể nạp trực tiếp thư mục vừa build, **hoặc tải sẵn file `antigravity-extension.zip`** tại **[GitHub Releases](https://github.com/hoangnamtaichua-prog/antygravity-extension/releases/latest)** rồi giải nén ra.
+
 1. Mở Google Chrome và vào địa chỉ `chrome://extensions`.
 2. Bật công tắc **Chế độ dành cho nhà phát triển (Developer mode)** ở góc trên bên phải.
 3. Bấm nút **Tải tiện ích đã giải nén (Load unpacked)** ở góc trên bên trái.
-4. Chọn thư mục đã build:
+4. Chọn thư mục vừa giải nén hoặc thư mục đã build:
    ```text
    <thư-mục-repo>/packages/chrome-extension/dist
    ```

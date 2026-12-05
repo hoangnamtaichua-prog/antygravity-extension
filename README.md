@@ -9,6 +9,7 @@
 [![Chrome MV3](https://img.shields.io/badge/Chrome-Manifest%20V3-4285F4?logo=googlechrome&logoColor=white)](https://developer.chrome.com/docs/extensions/develop/migrate/what-is-mv3)
 [![MCP](https://img.shields.io/badge/Protocol-MCP%20(stdio)-06b6d4)](https://modelcontextprotocol.io/)
 [![Node.js](https://img.shields.io/badge/Node.js-20%2B-339933?logo=node.js&logoColor=white)](https://nodejs.org/)
+[![Release](https://img.shields.io/github/v/release/hoangnamtaichua-prog/antygravity-extension?color=6366f1)](https://github.com/hoangnamtaichua-prog/antygravity-extension/releases/latest)
 [![License: PolyForm Noncommercial 1.0.0](https://img.shields.io/badge/License-PolyForm%20Noncommercial%201.0.0-orange.svg)](./LICENSE)
 
 </div>
@@ -93,10 +94,12 @@ What this script does:
 
 ### Step 3 — Load the Chrome Extension
 
+You can either load the folder you just built, **or download the pre-built `antigravity-extension.zip`** directly from **[GitHub Releases](https://github.com/hoangnamtaichua-prog/antygravity-extension/releases/latest)** and extract it.
+
 1. Open Google Chrome and navigate to `chrome://extensions`.
 2. Turn **ON** **Developer mode** (top-right toggle).
 3. Click **Load unpacked** (top-left).
-4. Select the built folder:
+4. Select either the extracted release folder or the built folder:
    ```text
    <path-to-repo>/packages/chrome-extension/dist
    ```

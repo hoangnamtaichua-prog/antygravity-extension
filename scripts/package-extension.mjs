@@ -17,6 +17,10 @@ fs.copyFileSync(
   path.join(extRoot, 'src', 'sidepanel', 'sidepanel.css'),
   path.join(stageDir, 'sidepanel', 'sidepanel.css')
 );
+const licensePath = path.join(repoRoot, 'LICENSE');
+if (fs.existsSync(licensePath)) {
+  fs.copyFileSync(licensePath, path.join(stageDir, 'LICENSE'));
+}
 
 await Promise.all([
   esbuild.build({
